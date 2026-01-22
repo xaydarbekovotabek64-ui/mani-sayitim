@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #0b1220;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 40px; /* <<< Services orasini ochadi */
+  list-style: none;
+  align-items: center;
+}
+
+.menu li {
+  cursor: pointer;
+}
+
+.btn {
+  background: #d3d3d3;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #f2f4f8;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #0b1220, #111c3a);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.hero-text button {
+  padding: 12px 30px;
+  border: none;
+  background: #fbfbfb;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.cars {
+  display: flex;
+  gap: 40px;
+}
+
+.cars img {
+  width: 800px; /* <<< rasm razmeri */
+  height: 600px;
+}
+
+/* SERVICES */
+.services {
+  display: flex;
+  gap: 30px;
+  padding: 80px;
+  background: #f2f4f8;
+}
+
+.card {
+  background: white;
+  padding: 100px;
+  border-radius: 50px;
+  width: 100%;
+  text-align: center;
+}
